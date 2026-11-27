@@ -1,0 +1,33 @@
+name: PlayerSystems
+version: '${version}'
+main: br.com.m4trixdev.Main
+api-version: '26.3'
+description: Profile, economy, rank and session infrastructure for Paper servers.
+author: M4trixDev
+website: https://github.com/m4trixdev
+libraries:
+  - org.xerial:sqlite-jdbc:${sqliteJdbcVersion}
+
+# Commands are registered through Paper's Brigadier lifecycle API (see CommandRegistrar), not here.
+permissions:
+  playersystems.command.balance:
+    description: Check your own balance.
+    default: true
+  playersystems.command.balance.others:
+    description: Check another player's balance.
+    default: op
+  playersystems.command.pay:
+    description: Send money to another player.
+    default: true
+  playersystems.command.economy:
+    description: Give or take money from any player.
+    default: op
+  playersystems.command.playtime:
+    description: Check your own playtime.
+    default: true
+  playersystems.command.playtime.others:
+    description: Check another player's playtime.
+    default: op
+  playersystems.command.rank:
+    description: Manage ranks, rank permissions and player ranks.
+    default: op

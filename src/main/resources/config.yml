@@ -1,0 +1,18 @@
+# PlayerSystems configuration.
+# Invalid values stop the plugin from enabling; the console log names the key that needs fixing.
+
+storage:
+  # SQLite database file, relative to the plugin folder.
+  file: playersystems.db
+
+economy:
+  # Shown before formatted amounts, e.g. "$1,250.00".
+  currency-symbol: "$"
+  # Balance given to an account the first time it is used. Up to two decimal places.
+  starting-balance: "0.00"
+  # Highest balance an account may hold. Deposits and transfers that would exceed it are rejected.
+  max-balance: "1000000000.00"
+
+ranks:
+  # Rank every player has implicitly. Created on startup if it does not exist yet.
+  default-rank: default
